@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FormularzLogowania.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="80"
+                Aspect="AspectFit" />
+
+            <Label
+                Text="Zaloguj się"
+                BackgroundColor="Teal"
+                TextColor="Black"
+                Style="{StaticResource Headline}" />
+
+
+            <Entry 
+                Placeholder="Adres e-mail:" 
+                x:Name="inputEmail" />
+            <Entry 
+                Placeholder="Hasło:" 
+                x:Name="inputPassword" 
+                IsPassword="True" />
+
+            <Button
+                x:Name="loginButton"
+                Text="Zaloguj się" 
+                BackgroundColor="Blue"
+                Clicked="onLoginClicked"
+                HorizontalOptions="Center"
+                WidthRequest="200"/>
+
+            <Label x:Name="infoLabel"
+                Text=""
+                HorizontalOptions="Center" />
+            
+            <Button Text="Nie pamiętasz hasła?"
+                BackgroundColor="Transparent"
+                TextColor="Black"
+                HorizontalOptions="Center" />
+            <Label Text="lub zaloguj się przez"
+                HorizontalOptions="Center"
+                TextColor="Gray" />
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="20">
+                <Image Source="google.png" HeightRequest="40" WidthRequest="40" />
+                <Image Source="facebook.png" HeightRequest="40" WidthRequest="40" />
+                <Image Source="apple.png" HeightRequest="40" WidthRequest="40" />
+            </HorizontalStackLayout>
+
+            <Button Text="Załóż nowe konto"
+                BackgroundColor="Transparent"
+                TextColor="Blue"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
